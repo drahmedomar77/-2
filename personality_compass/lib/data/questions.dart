@@ -1,0 +1,63 @@
+import '../models/quiz_item.dart';
+
+/// 30 عبارة، ست لكل بُعد: ثلاث إيجابية وثلاث معكوسة.
+/// العبارات مبنية على أسلوب بنود IPIP المفتوحة المصدر، مصاغة بالعربية
+/// الفصيحة المباشرة، ومرتّبة بالتناوب بين الأبعاد لتقليل نمط الإجابة.
+const List<QuizItem> kQuestions = <QuizItem>[
+  QuizItem('أحب التجارب والأفكار الجديدة.', Trait.openness),
+  QuizItem('أنجز مهامي في الوقت المحدد.', Trait.conscientiousness),
+  QuizItem('أستمتع بوجود الناس حولي في المناسبات.', Trait.extraversion),
+  QuizItem('أهتم بمشاعر الآخرين وأسأل عن أحوالهم.', Trait.agreeableness),
+  QuizItem('أحافظ على هدوئي في المواقف الضاغطة.', Trait.stability),
+  QuizItem('أترك أشيائي مبعثرة وأفقدها كثيرًا.', Trait.conscientiousness,
+      reversed: true),
+  QuizItem('أفضل البقاء صامتًا في المجموعات.', Trait.extraversion,
+      reversed: true),
+  QuizItem('أقلق كثيرًا من أمور قد لا تحدث.', Trait.stability, reversed: true),
+  QuizItem('أفضّل الروتين وأتجنب التغيير.', Trait.openness, reversed: true),
+  QuizItem('أنتصر لرأيي ولو جرح ذلك من حولي.', Trait.agreeableness,
+      reversed: true),
+  QuizItem('لا أهتم بالمناقشات الفكرية وأجدها مضيعة للوقت.',
+      Trait.openness,
+      reversed: true),
+  QuizItem('أضع خطة قبل أن أبدأ أي عمل مهم.', Trait.conscientiousness),
+  QuizItem('أبدأ الحديث مع من لا أعرفهم بسهولة.', Trait.extraversion),
+  QuizItem('أساعد من يحتاج المساعدة دون أن يُطلب مني.',
+      Trait.agreeableness),
+  QuizItem('أتعامل مع المشكلات بهدوء دون توتر.', Trait.stability),
+  QuizItem('أؤجل ما يجب إنجازه إلى آخر لحظة.', Trait.conscientiousness,
+      reversed: true),
+  QuizItem('أبتعد عن الأماكن المزدحمة والمليئة بالحركة.',
+      Trait.extraversion,
+      reversed: true),
+  QuizItem('تتغير مشاعري بسرعة دون سبب واضح.', Trait.stability,
+      reversed: true),
+  QuizItem('لديّ خيال خصب وأحب التخيّل.', Trait.openness),
+  QuizItem('أجد صعوبة في الثقة بالناس.', Trait.agreeableness, reversed: true),
+  QuizItem('أنتبه للتفاصيل ولا تمرّ عليّ الأخطاء الصغيرة.',
+      Trait.conscientiousness),
+  QuizItem('أشعر بالطاقة بعد لقاء الأصدقاء.', Trait.extraversion),
+  QuizItem('أحاول التوفيق بين الآراء عند الخلاف.', Trait.agreeableness),
+  QuizItem('أستعيد توازني بسرعة بعد موقف مزعج.', Trait.stability),
+  QuizItem('لا يهمني الفن أو الجمال في الأشياء من حولي.',
+      Trait.openness,
+      reversed: true),
+  QuizItem('أبدأ المهام ثم أتوقف عنها قبل إنهائها.',
+      Trait.conscientiousness,
+      reversed: true),
+  QuizItem('أبقى في الخلف وأترك القيادة لغيري.', Trait.extraversion,
+      reversed: true),
+  QuizItem('أفكر في أسوأ الاحتمالات في كل موقف.', Trait.stability,
+      reversed: true),
+  QuizItem('أبحث عن أنشطة مختلفة بدل تكرار ما اعتدته.', Trait.openness),
+  QuizItem('أردّ بقسوة إذا أخطأ أحد معي.', Trait.agreeableness, reversed: true),
+];
+
+/// خيارات مقياس ليكرت الخماسي.
+const List<String> kScaleLabels = <String>[
+  'لا ينطبق إطلاقًا',
+  'ينطبق قليلًا',
+  'ينطبق أحيانًا',
+  'ينطبق غالبًا',
+  'ينطبق تمامًا',
+];
